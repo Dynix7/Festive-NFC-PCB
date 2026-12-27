@@ -1,0 +1,29 @@
+P  JOB   Festive-PCB                                                            
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(U2-FD-Pad4)                                          
+P  NNAMEM0001 unconnected-(U2-SCL-Pad3)                                         
+P  NNAMEM0002 unconnected-(U2-SDA-Pad5)                                         
+327M0000            U2    -4          A01X+064291Y-043316X0594Y0197R270 S2      
+327M0001            U2    -3          A01X+064035Y-043316X0594Y0197R270 S2      
+327M0002            U2    -5          A01X+064291Y-041619X0594Y0197R270 S2      
+367N/C              H1         MD2520UA00X+046654Y-028740X2520Y0000R000 S0      
+327NET-(D1-A)       D1    -2          A01X+063780Y-045507X0384Y0551R090 S2      
+327NET-(D1-A)       R1    -2          A01X+062402Y-045487X0315Y0374R090 S2      
+327NET-(D1-K)       U2    -2          A01X+063780Y-043316X0594Y0197R270 S2      
+327NET-(D1-K)       D1    -1          A01X+063780Y-044769X0384Y0551R090 S2      
+327NET-(D1-K)       C1    -2          A01X+062402Y-042948X0354Y0374R090 S2      
+317NET-(U2-LA)      VIA        MD0118PA00X+064961Y-042603X0315Y0000R000 S3      
+327NET-(U2-LA)      U2    -1          A01X+063524Y-043316X0594Y0197R270 S2      
+317NET-(U2-LA)      AE1   -2    D0118PA00X+067313Y-036561X0318Y0318R270 S0      
+317NET-(U2-LB)      VIA        MD0118PA00X+065813Y-037061X0315Y0000R000 S3      
+327NET-(U2-LB)      U2    -8          A01X+063524Y-041619X0594Y0197R270 S2      
+327NET-(U2-LB)      AE1   -1          A01X+065813Y-037061X0295Y0118R180 S3      
+327NET-(U2-VCC)     U2    -7          A01X+063780Y-041619X0594Y0197R270 S2      
+327NET-(U2-VCC)     U2    -6          A01X+064035Y-041619X0594Y0197R270 S2      
+327NET-(U2-VCC)     C1    -1          A01X+062402Y-042338X0354Y0374R090 S2      
+327NET-(U2-VCC)     R1    -1          A01X+062402Y-044838X0315Y0374R090 S2      
+999                                                                             
